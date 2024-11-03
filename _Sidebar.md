@@ -4,4 +4,4 @@
 * [docker mysql](https://github.com/marhaedgh/rbln-infer-server/wiki/docker-%E2%80%90--mysql-%EC%8B%A4%ED%96%89)
 
 ### 기타
-* [파일 설명]()
+* [파일 설명](https://github.com/marhaedgh/rbln-infer-server/wiki/%ED%8C%8C%EC%9D%BC-%EC%84%A4%EB%AA%85)
