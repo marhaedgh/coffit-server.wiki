@@ -1,3 +1,7 @@
+_현재는 사용하지 않음, 참고_
+
+<br/>
+
 도커 설치후 다음 스텝 밟기
 <br/>
 
@@ -32,3 +36,4 @@ sudo docker run --privileged --shm-size=1g --ulimit memlock=-1 \
 ```bash
 $ tritonserver --model-repository /opt/tritonserver/vllm_backend/samples/model_repository
 ```
+
