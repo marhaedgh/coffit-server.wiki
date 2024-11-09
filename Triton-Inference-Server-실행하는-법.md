@@ -16,7 +16,7 @@ sudo docker run --privileged --shm-size=1g --ulimit memlock=-1 \
 
 컨테이너 실행시 사용할 것
 ```bash
-$ pip3 install -i https://pypi.rbln.ai/simple/ "rebel-compiler>=0.5.2" "optimum-rbln>=0.1.4" vllm-rbln
+$ pip3 install -i https://pypi.rbln.ai/simple rebel-compiler==0.5.12 optimum-rbln==0.1.12 vllm-rbln==0.1.0
 $ tritonserver --model-repository /opt/tritonserver/vllm_backend/samples/model_repository
 ```
 
